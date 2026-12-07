@@ -1,0 +1,15 @@
+# Obsidian 和系统生成的本地文件
+.obsidian/
+.trash/
+.DS_Store
+._*
+Thumbs.db
+
+# 仅在本机保留的内容
+/private/
+/scratch/
+.env
+.env.*
+*.pem
+*.key
+*.log
